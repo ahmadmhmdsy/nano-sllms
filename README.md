@@ -34,9 +34,6 @@ human-facing quickstart, while webui/AGENTS.md owns its policy.
 
 # Core line — human usage reference (S/P/T pipeline, PLAN.md §5.3 applies)
 
-# nano_SLMs
-
-
 Plan history and milestones: `PLAN.md`. Agent routing: `AGENTS.md`.
 
 ## Environment
